@@ -1,0 +1,160 @@
+--- Session Date: 2026-04-12 18:57:34 ---
+Final Score: 3
+Enemies Caught: 2
+Wins: 1
+Losses: 0
+Total Moves: 5
+Rounds Played: 1
+
+--- Session Date: 2026-04-12 19:11:42 ---
+Final Score: 2
+Enemies Caught: 2
+Wins: 1
+Losses: 0
+Total Moves: 12
+Rounds Played: 1
+
+--- Session Date: 2026-04-12 19:12:14 ---
+Final Score: 2
+Enemies Caught: 2
+Wins: 1
+Losses: 0
+Total Moves: 18
+Rounds Played: 1
+
+--- Session Date: 2026-04-12 19:13:45 ---
+Final Score: 0
+Enemies Caught: 0
+Wins: 0
+Losses: 1
+Total Moves: 12
+Rounds Played: 0
+
+--- Session Date: 2026-04-12 19:17:17 ---
+Final Score: 0
+Enemies Caught: 0
+Wins: 0
+Losses: 1
+Total Moves: 2
+Rounds Played: 0
+
+--- Session Date: 2026-04-12 19:44:00 ---
+Final Score: 3
+Enemies Caught: 2
+Wins: 1
+Losses: 0
+Total Moves: 9
+Rounds Played: 1
+
+--- Session Date: 2026-04-12 19:51:52 ---
+Final Score: 0
+Enemies Caught: 0
+Wins: 0
+Losses: 1
+Total Moves: 11
+Rounds Played: 0
+
+--- Session Date: 2026-04-12 19:54:52 ---
+Final Score: 2
+Enemies Caught: 1
+Wins: 0
+Losses: 1
+Total Moves: 17
+Rounds Played: 0
+
+--- Session Date: 2026-04-12 19:57:32 ---
+Final Score: 0
+Enemies Caught: 0
+Wins: 0
+Losses: 1
+Total Moves: 6
+Rounds Played: 0
+
+--- Session Date: 2026-04-12 20:35:08 ---
+Final Score: 3
+Enemies Caught: 2
+Wins: 1
+Losses: 0
+Total Moves: 19
+Rounds Played: 1
+
+--- Session Date: 2026-04-12 21:06:29 ---
+Final Score: 6
+Enemies Caught: 4
+Wins: 2
+Losses: 1
+Total Moves: 35
+Rounds Played: 2
+
+--- Session Date: 2026-04-12 21:47:34 ---
+Final Score: 3
+Enemies Caught: 2
+Wins: 1
+Losses: 0
+Total Moves: 11
+Rounds Played: 1
+
+--- Session Date: 2026-04-12 22:24:25 ---
+Final Score: 0
+Enemies Caught: 0
+Wins: 0
+Losses: 0
+Total Moves: 0
+Rounds Played: 0
+
+--- Session Date: 2026-04-12 22:25:04 ---
+Final Score: 0
+Enemies Caught: 0
+Wins: 0
+Losses: 0
+Total Moves: 0
+Rounds Played: 0
+
+--- Session Date: 2026-04-12 22:41:31 ---
+Final Score: 2
+Enemies Caught: 1
+Wins: 0
+Losses: 1
+Total Moves: 16
+Rounds Played: 0
+
+--- Session Date: 2026-04-26 15:15:57 ---
+Final Score: 1
+Enemies Caught: 1
+Wins: 0
+Losses: 0
+Total Moves: 2
+Rounds Played: 0
+
+--- Session Date: 2026-04-26 15:19:53 ---
+Final Score: 2
+Enemies Caught: 2
+Wins: 1
+Losses: 0
+Total Moves: 26
+Rounds Played: 1
+
+--- Session Date: 2026-04-26 15:33:08 ---
+Final Score: 9
+Enemies Caught: 6
+Wins: 3
+Losses: 0
+Total Moves: 39
+Rounds Played: 3
+
+--- Session Date: 2026-04-26 15:51:42 ---
+Final Score: 26
+Enemies Caught: 21
+Wins: 10
+Losses: 4
+Total Moves: 189
+Rounds Played: 10
+
+--- Session Date: 2026-05-30 10:00:31 ---
+Final Score: 7
+Enemies Caught: 7
+Wins: 3
+Losses: 2
+Total Moves: 44
+Rounds Played: 3
+

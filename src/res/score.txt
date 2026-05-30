@@ -1,0 +1,70 @@
+Date and Time: 2026-04-12 17:34:36
+Games Played: 1
+Correct First Attempts: 2
+Correct Second Attempts: 1
+Incorrect Attempts: 7
+Score: 5 points
+
+Date and Time: 2026-04-12 19:12:40
+Games Played: 1
+Correct First Attempts: 0
+Correct Second Attempts: 0
+Incorrect Attempts: 10
+Score: 0 points
+
+Date and Time: 2026-04-12 19:14:14
+Games Played: 1
+Correct First Attempts: 0
+Correct Second Attempts: 0
+Incorrect Attempts: 10
+Score: 0 points
+
+Date and Time: 2026-04-12 19:17:51
+Games Played: 1
+Correct First Attempts: 2
+Correct Second Attempts: 1
+Incorrect Attempts: 7
+Score: 5 points
+
+Date and Time: 2026-04-12 19:44:29
+Games Played: 1
+Correct First Attempts: 0
+Correct Second Attempts: 0
+Incorrect Attempts: 10
+Score: 0 points
+
+Date and Time: 2026-04-12 21:07:36
+Games Played: 1
+Correct First Attempts: 0
+Correct Second Attempts: 0
+Incorrect Attempts: 10
+Score: 0 points
+
+Date and Time: 2026-04-12 23:36:01
+Games Played: 1
+Correct First Attempts: 0
+Correct Second Attempts: 0
+Incorrect Attempts: 10
+Score: 0 points
+
+Date and Time: 2026-04-12 23:38:46
+Games Played: 1
+Correct First Attempts: 1
+Correct Second Attempts: 0
+Incorrect Attempts: 9
+Score: 2 points
+
+Date and Time: 2026-05-30 09:45:29
+Games Played: 1
+Correct First Attempts: 3
+Correct Second Attempts: 0
+Incorrect Attempts: 7
+Score: 6 points
+
+Date and Time: 2026-05-30 09:58:27
+Games Played: 1
+Correct First Attempts: 5
+Correct Second Attempts: 0
+Incorrect Attempts: 5
+Score: 10 points
+

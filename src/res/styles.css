@@ -1,0 +1,153 @@
+.root-box {
+    -fx-background-color: #f8fafc;
+    -fx-alignment: center;
+    -fx-padding: 25;
+    -fx-spacing: 20;
+    -fx-border-color: #e2e8f0;
+    -fx-border-width: 0 0 0 5;
+}
+
+.label {
+    -fx-font-family: "Segoe UI Semibold", "System";
+    -fx-font-size: 18px;
+    -fx-text-fill: #1e293b;
+}
+
+.button {
+    -fx-font-family: "Segoe UI", "System";
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-background-color: linear-gradient(to bottom, #6366f1, #4f46e5);
+    -fx-text-fill: white;
+    -fx-background-radius: 8;
+    -fx-padding: 10 15;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(three-pass-box, rgba(79, 70, 229, 0.3), 8, 0, 0, 3);
+}
+
+.button:hover {
+    -fx-background-color: #6366f1;
+    -fx-effect: dropshadow(three-pass-box, rgba(79, 70, 229, 0.5), 10, 0, 0, 4);
+}
+
+.button:pressed {
+    -fx-background-color: #4338ca;
+    -fx-translate-y: 2;
+}
+
+.button:disabled {
+    -fx-background-color: #e2e8f0;
+    -fx-text-fill: #94a3b8;
+    -fx-opacity: 0.8;
+    -fx-effect: none;
+}
+
+.text-field {
+    -fx-font-size: 14px;
+    -fx-background-color: white;
+    -fx-border-color: #cbd5e1;
+    -fx-border-radius: 5;
+    -fx-padding: 8;
+    -fx-max-width: 250;
+}
+
+.question-label {
+    -fx-text-alignment: center;
+    -fx-font-size: 15px;
+    -fx-text-fill: #475569;
+}
+
+.main-root {
+    -fx-background-color: #f0f4f7;
+    -fx-padding: 30;
+    -fx-alignment: center;
+}
+
+.stats-header {
+    -fx-background-color: white;
+    -fx-padding: 10 15;
+    -fx-background-radius: 10;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.1), 10, 0, 0, 0);
+    -fx-font-family: "Segoe UI";
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2c3e50;
+}
+
+.stats-header .label {
+    -fx-font-family: "Segoe UI";
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2c3e50;
+}
+
+.glossary-container {
+    -fx-background-color: white;
+    -fx-background-radius: 10;
+    -fx-border-color: #d1d8e0;
+    -fx-border-radius: 10;
+    -fx-padding: 15;
+    -fx-min-width: 180;
+}
+
+.glossary-title {
+    -fx-font-weight: bold;
+    -fx-underline: true;
+    -fx-font-size: 16px;
+}
+
+.legend-hero, .legend-enemy, .legend-trap, .legend-safe {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+}
+
+.legend-hero {
+    -fx-text-fill: blue;
+}
+.legend-enemy {
+    -fx-text-fill: orange;
+}
+.legend-trap {
+    -fx-text-fill: #FFB6C1;
+}
+.legend-safe {
+    -fx-text-fill: #90EE90;
+}
+
+.hero-label {
+    -fx-font-weight: bold;
+    -fx-text-fill: blue;
+    -fx-font-size: 16px;
+}
+
+.enemy-label {
+    -fx-font-weight: bold;
+    -fx-text-fill: orange;
+    -fx-font-size: 15px;
+}
+
+.grid-cell {
+    -fx-border-color: #cccccc;
+    -fx-background-color: white;
+}
+
+.cell-safe {
+    -fx-background-color: #90EE90;
+}
+.cell-trap {
+    -fx-background-color: #FFB6C1;
+}
+.cell-highlight-hero {
+    -fx-background-color: #FFD700;
+}
+.cell-highlight-enemy {
+    -fx-background-color: #DA70D6;
+}
+
+.button-2 {
+    -fx-font-size: 14px;
+    -fx-background-color: #4CAF50;
+    -fx-text-fill: white;
+    -fx-border-radius: 5;
+    -fx-padding: 5 10;
+}

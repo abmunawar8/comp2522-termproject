@@ -1,0 +1,26 @@
+lesson 1:	modifiers and initializers in class MyGame
+         	encapsulation in class GameEntity
+
+lesson 2:       inheritance in class Hero and Enemy
+                exceptions in class MyGame
+
+lesson 3:       overriding in class SwiftBug, TankBug, and BeetleBug
+                substitution in class MyGame
+
+lesson 4:       abstract methods in class Enemy
+                abstract classes in class GameEntity
+
+lesson 5:       collections in class MyGame
+                iterator in class MyGame
+
+lesson 6:       lambda expressions in class MyGame
+                
+lesson 8:       file in class MyGame
+
+lesson 9:       
+
+lesson 10:      GUI in class MyGame
+
+lesson 11:      unit tests in class HeroTest
+
+lesson 12:      design patterns in class EnemyFactory
